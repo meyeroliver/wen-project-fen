@@ -3,13 +3,13 @@ import { TooltipProvider } from "@/components/ui/tooltip";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { BrowserRouter, Route, Routes } from "react-router-dom";
 import About from "./pages/About";
+import Contact from "./pages/Contact";
+import Donate from "./pages/Donate";
+import Events from "./pages/Events";
+import Gallery from "./pages/Gallery";
 import Home from "./pages/Home";
-// import Events from "./pages/Events";
-// import Gallery from "./pages/Gallery";
-// import Sponsors from "./pages/Sponsors";
-// import Donate from "./pages/Donate";
-// import Contact from "./pages/Contact";
-// import NotFound from "./pages/NotFound";
+import NotFound from "./pages/NotFound";      
+import Sponsors from "./pages/Sponsors";
 
 const queryClient = new QueryClient();
 
@@ -22,12 +22,12 @@ const App = () => (
         <Routes>
           <Route path="/" element={<Home />} />
           <Route path="/about" element={<About />} />
-          {/*<Route path="/events" element={<Events />} />
+          <Route path="/events" element={<Events />} />
           <Route path="/gallery" element={<Gallery />} />
           <Route path="/sponsors" element={<Sponsors />} />
           <Route path="/donate" element={<Donate />} />
           <Route path="/contact" element={<Contact />} />
-          <Route path="*" element={<NotFound />} /> */}
+          <Route path="*" element={<NotFound />} />
         </Routes>
       </BrowserRouter>
     </TooltipProvider>
